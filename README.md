@@ -104,7 +104,7 @@ After completing this project, you will understand:
 
 ## 👨‍💻 Author
 
-**Divya Dharshini**
+**Divyadharshini B**
 Computer Science and Engineering Student
 
 ---
